@@ -9,7 +9,7 @@
 # when a new digest or version is published (.github/dependabot.yml); keep the tag in step with
 # `packageManager` in the root package.json. To check or refresh it by hand:
 #   docker buildx imagetools inspect oven/bun:1.4.4-slim
-FROM oven/bun:1.4.4-slim@sha256:1846adf22496bd711036aae8be147e57bdebbaea2e5264e3e0b5af1db187d9a4 AS base
+FROM oven/bun:1.4.5-slim@sha256:b780593f3e10918cbdaec3d5a08d52224b9198069a65eb47812085c2ec007643 AS base
 WORKDIR /usr/src/app
 
 # Production dependencies only, for the workspaces the API is built from. The manifests of the
