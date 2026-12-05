@@ -98,7 +98,7 @@ jobs:
       # The one place the repository uses npm (docs/internal/releasing.md, "Which CLI uploads"):
       # `bun publish` has no provenance and no trusted publishing. Node 24 ships npm 11; the
       # script refuses an npm older than 11.5.1, the first with trusted publishing.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with: { node-version: 24 }
       - run: bun install --frozen-lockfile --ignore-scripts
       - name: Build, pack, check and publish what the registry does not have yet
